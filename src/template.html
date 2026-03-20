@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Weather App</h1>
+        <nav>
+            <button>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>home</title><path d="M10,20V14H14V20H19V12H22L12,3L2,12H5V20H10Z" /></svg>
+                Home
+            </button>
+            <button id="city">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>plus-box</title><path d="M17,13H13V17H11V13H7V11H11V7H13V11H17M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3Z" /></svg>
+                New city
+            </button>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <div class="current">
+            <h2></h2>
+            <div class="temperature"></div>
+            <div class="date"></div>
+            <div class="feels-temperature"></div>
+            <div class="description"></div>
+        </div>
+
+        <div class="days">
+            <div>
+                <div class="date"></div>
+                <div class="weather"></div>
+                <div class="feelTemp"></div>
+            </div>
+            <div>
+                <div class="date"></div>
+                <div class="weather"></div>
+                <div class="feelTemp"></div>
+            </div>
+            <div>
+                <div class="date"></div>
+                <div class="weather"></div>
+                <div class="feelTemp"></div>
+            </div>
+            <div>
+                <div class="date"></div>
+                <div class="weather"></div>
+                <div class="feelTemp"></div>
+            </div>
+            <div>
+                <div class="date"></div>
+                <div class="weather"></div>
+                <div class="feelTemp"></div>
+            </div>
+            <div>
+                <div class="date"></div>
+                <div class="weather"></div>
+                <div class="feelTemp"></div>
+            </div>
+            <div>
+                <div class="date"></div>
+                <div class="weather"></div>
+                <div class="feelTemp"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="additional-info">
+        <div class="sun"></div>
+        <div class="humidity"></div>
+    </div>
+
+    <dialog>
+        <form>
+            <label for="city">New city</label>
+            <input type="text" name="city" id="city">
+            <button type="submit">Submit</button>
+        </form>
+    </dialog>
+</body>
+</html>
